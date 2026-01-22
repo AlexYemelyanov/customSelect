@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CUSTOM SELECT</title>
+  </head>
+  <body>
+    <div class="giftCert__form--cost">
+      <lable class="giftCert__form--cost-lable" for="COST_CERT_INPUT">
+        <input
+          type="hidden"
+          name="ammount"
+          id="COST_CERT_INPUT"
+          required
+          value=""
+        />
+      </lable>
+
+      <button
+        type="button"
+        class="giftCert__cost-select"
+        data-select="amount"
+        aria-haspopup="listbox"
+        aria-expanded="false"
+      >
+        <span class="giftCert__cost-select--text">Сумма сертификата</span>
+        <span class="giftCert__cost-select--arrow">
+          <svg
+            viewBox="0 0 24.5723 20.8857"
+            xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+            width="24.572266"
+            height="20.885742"
+            opacity="0.300000012"
+            fill="none"
+          >
+            <rect
+              id="icon-park-outline:arrow-up"
+              width="24.571430"
+              height="20.885712"
+              x="0.000000"
+              y="0.000000"
+              transform="matrix(-1,-8.74228e-08,8.74228e-08,-1,24.5723,20.8857)"
+            />
+            <path
+              id="Vector"
+              d="M0 6.68343L7.89796 0L15.7959 6.68343"
+              fill-rule="nonzero"
+              stroke="rgb(9,51,13)"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2.457143"
+              transform="matrix(-1,-8.74228e-08,8.74228e-08,-1,20.1289,13.6526)"
+            />
+          </svg>
+        </span>
+      </button>
+      <ul class="giftCert__cost-select--list" role="listbox">
+        <li class="giftCert__cost-select--item" data-value="50" role="option">
+          50 BYN
+        </li>
+        <div class="item__divider"></div>
+        <li class="giftCert__cost-select--item" data-value="100" role="option">
+          100 BYN
+        </li>
+        <div class="item__divider"></div>
+        <li class="giftCert__cost-select--item" data-value="150" role="option">
+          150 BYN
+        </li>
+        <div class="item__divider"></div>
+        <li class="giftCert__cost-select--item" data-value="200" role="option">
+          200 BYN
+        </li>
+        <div class="item__divider"></div>
+        <li class="giftCert__cost-select--item" data-value="300" role="option">
+          300 BYN
+        </li>
+        <div class="item__divider"></div>
+        <li class="giftCert__cost-select--item" data-value="500" role="option">
+          500 BYN
+        </li>
+        <div class="item__divider"></div>
+        <li class="giftCert__cost-select--item" data-value="1000" role="option">
+          1000 BYN
+        </li>
+        <div class="item__divider"></div>
+        <li class="giftCert__cost-select--item" data-value="5000" role="option">
+          5000 BYN
+        </li>
+      </ul>
+    </div>
+  </body>
+</html>
